@@ -1,0 +1,251 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* TrustLens AI - Dark Cyberpunk Theme */
+    --background: 240 10% 4%;
+    --foreground: 180 100% 95%;
+
+    --card: 240 8% 8%;
+    --card-foreground: 180 100% 95%;
+
+    --popover: 240 10% 6%;
+    --popover-foreground: 180 100% 95%;
+
+    --primary: 185 100% 50%;
+    --primary-foreground: 240 10% 4%;
+
+    --secondary: 270 60% 55%;
+    --secondary-foreground: 180 100% 95%;
+
+    --muted: 240 6% 12%;
+    --muted-foreground: 180 20% 60%;
+
+    --accent: 185 80% 45%;
+    --accent-foreground: 180 100% 95%;
+
+    --destructive: 0 85% 55%;
+    --destructive-foreground: 180 100% 95%;
+
+    --warning: 45 100% 55%;
+    --warning-foreground: 240 10% 4%;
+
+    --success: 150 85% 45%;
+    --success-foreground: 180 100% 95%;
+
+    --border: 185 50% 20%;
+    --input: 240 8% 12%;
+    --ring: 185 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Cyberpunk specific colors */
+    --cyber-cyan: 185 100% 50%;
+    --cyber-purple: 270 80% 60%;
+    --cyber-pink: 330 85% 55%;
+    --cyber-blue: 210 90% 55%;
+    --obsidian: 240 10% 4%;
+    --charcoal: 240 8% 10%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Custom scrollbar for cyberpunk theme */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--obsidian));
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, hsl(var(--cyber-cyan)), hsl(var(--cyber-purple)));
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--cyber-cyan));
+  }
+}
+
+@layer utilities {
+  /* Cyberpunk glow effects */
+  .glow-cyan {
+    box-shadow: 0 0 20px hsl(var(--cyber-cyan) / 40%),
+                0 0 40px hsl(var(--cyber-cyan) / 20%);
+  }
+
+  .glow-purple {
+    box-shadow: 0 0 20px hsl(var(--cyber-purple) / 40%),
+                0 0 40px hsl(var(--cyber-purple) / 20%);
+  }
+
+  .glow-danger {
+    box-shadow: 0 0 20px hsl(var(--destructive) / 40%),
+                0 0 40px hsl(var(--destructive) / 20%);
+  }
+
+  .glow-success {
+    box-shadow: 0 0 20px hsl(var(--success) / 40%),
+                0 0 40px hsl(var(--success) / 20%);
+  }
+
+  .glow-warning {
+    box-shadow: 0 0 20px hsl(var(--warning) / 40%),
+                0 0 40px hsl(var(--warning) / 20%);
+  }
+
+  /* Text glow */
+  .text-glow-cyan {
+    text-shadow: 0 0 10px hsl(var(--cyber-cyan) / 60%),
+                 0 0 20px hsl(var(--cyber-cyan) / 40%);
+  }
+
+  .text-glow-purple {
+    text-shadow: 0 0 10px hsl(var(--cyber-purple) / 60%),
+                 0 0 20px hsl(var(--cyber-purple) / 40%);
+  }
+
+  /* Gradient backgrounds */
+  .bg-cyber-gradient {
+    background: linear-gradient(135deg, hsl(var(--obsidian)) 0%, hsl(var(--charcoal)) 100%);
+  }
+
+  .bg-cyber-card {
+    background: linear-gradient(145deg, hsl(var(--card)) 0%, hsl(240 10% 6%) 100%);
+    border: 1px solid hsl(var(--border));
+  }
+
+  /* Animated border */
+  .border-animated {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .border-animated::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, hsl(var(--cyber-cyan)), transparent);
+    animation: borderSlide 3s linear infinite;
+  }
+
+  @keyframes borderSlide {
+    0% { left: -100%; }
+    100% { left: 100%; }
+  }
+
+  /* Pulse animation for risk indicators */
+  .pulse-cyan {
+    animation: pulseCyan 2s ease-in-out infinite;
+  }
+
+  @keyframes pulseCyan {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+
+  .pulse-danger {
+    animation: pulseDanger 1.5s ease-in-out infinite;
+  }
+
+  @keyframes pulseDanger {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+  }
+
+  /* Scan line effect */
+  .scanlines {
+    position: relative;
+  }
+
+  .scanlines::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      hsl(var(--cyber-cyan) / 3%) 2px,
+      hsl(var(--cyber-cyan) / 3%) 4px
+    );
+    pointer-events: none;
+  }
+
+  /* Matrix rain effect class */
+  .matrix-bg {
+    background-image:
+      linear-gradient(hsl(var(--cyber-cyan) / 10%) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--cyber-cyan) / 10%) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}
+
+/* Risk level specific styling */
+.risk-low {
+  @apply border-l-[#22c55e];
+  border-left-width: 4px;
+}
+
+.risk-medium {
+  @apply border-l-[#eab308];
+  border-left-width: 4px;
+}
+
+.risk-high {
+  @apply border-l-[#f97316];
+  border-left-width: 4px;
+}
+
+.risk-critical {
+  @apply border-l-[#ef4444];
+  border-left-width: 4px;
+  animation: criticalPulse 2s ease-in-out infinite;
+}
+
+@keyframes criticalPulse {
+  0%, 100% {
+    box-shadow: 0 0 5px hsl(var(--destructive) / 30%);
+  }
+  50% {
+    box-shadow: 0 0 20px hsl(var(--destructive) / 50%);
+  }
+}
+
+/* Glass morphism effect */
+.glass {
+  background: hsl(var(--card) / 60%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid hsl(var(--border) / 30%);
+}
+
+/* Guage meter */
+.gauge-meter {
+  background: conic-gradient(
+    hsl(var(--cyber-cyan)) 0deg,
+    hsl(var(--cyber-cyan)) calc(var(--percentage) * 3.6deg),
+    hsl(var(--muted)) calc(var(--percentage) * 3.6deg),
+    hsl(var(--muted)) 360deg
+  );
+}
