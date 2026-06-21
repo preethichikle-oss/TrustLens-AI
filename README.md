@@ -46,28 +46,28 @@ TrustLens AI is an advanced, privacy-first security scanner that analyzes Docume
 ## Screenshots
 
 ### Home Dashboard
-[<img width="1918" height="1035" alt="image" src="https://github.com/user-attachments/assets/785f98ef-ba1d-40d4-bfc8-6de3f6c5a397" />
-]
+<img width="1918" height="1035" alt="image" src="https://github.com/user-attachments/assets/785f98ef-ba1d-40d4-bfc8-6de3f6c5a397" />
+
 
 ### URL Analysis
-[<img width="1631" height="975" alt="image" src="https://github.com/user-attachments/assets/bbace1c8-a080-4263-8c7e-5e031a37cbb2" />
-]
+<img width="1631" height="975" alt="image" src="https://github.com/user-attachments/assets/bbace1c8-a080-4263-8c7e-5e031a37cbb2" />
+
 
 ### QR Code Analysis
-[<img width="1632" height="972" alt="image" src="https://github.com/user-attachments/assets/c2a1b785-61c8-444c-b3af-1411221b4fbd" />
-]
+<img width="1632" height="972" alt="image" src="https://github.com/user-attachments/assets/c2a1b785-61c8-444c-b3af-1411221b4fbd" />
+
 
 ### Document Analysis
-[<img width="1637" height="981" alt="image" src="https://github.com/user-attachments/assets/f38f9188-a6ba-49a4-ae5e-de412774795c" />
-]
+<img width="1637" height="981" alt="image" src="https://github.com/user-attachments/assets/f38f9188-a6ba-49a4-ae5e-de412774795c" />
+
 
 ### AI Assistant Chat
-[<img width="1661" height="972" alt="image" src="https://github.com/user-attachments/assets/06cce623-d6fc-4581-85de-5cb0514cd155" />
-]
+<img width="1661" height="972" alt="image" src="https://github.com/user-attachments/assets/06cce623-d6fc-4581-85de-5cb0514cd155" />
+
 
 ### Analysis report
-[<img width="547" height="923" alt="image" src="https://github.com/user-attachments/assets/b258cdd3-a6a0-45fe-b7bb-16a3b83fc333" />
-]
+<img width="547" height="923" alt="image" src="https://github.com/user-attachments/assets/b258cdd3-a6a0-45fe-b7bb-16a3b83fc333" />
+
 
 ## Project Structure
 
